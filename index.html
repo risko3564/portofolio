@@ -1,189 +1,178 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Abdurrasyid Riskullah – Portfolio</title>
-  <meta name="description" content="Portfolio web Abdurrasyid Riskullah – Fresh Graduate, Informatics Student, Frontend & Backend Enthusiast." />
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<title>Abdurrasyid Riskullah — Portofolio</title>
+<meta name="claude:search" content="Situs portofolio pribadi Abdurrasyid Riskullah, mahasiswa Teknik Informatika Universitas Esa Unggul dari Bekasi. Berisi profil, skill dengan bar animasi, pengalaman kerja, proyek kuliah, dan kontak. Tampilan satu halaman dengan mode terang/gelap, efek mengetik, dan animasi saat scroll. Mirip CV online atau personal landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f7f8fb;--card:#fff;--text:#1b2133;--muted:#5b647a;--line:#e3e7ef;--acc:#3b6cf6;--acc2:#8b5cf6;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1320;--card:#181d2e;--text:#e8ecf6;--muted:#9aa3ba;--line:#262d44;--acc:#6f95ff;--acc2:#a78bfa;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1320;--card:#181d2e;--text:#e8ecf6;--muted:#9aa3ba;--line:#262d44;--acc:#6f95ff;--acc2:#a78bfa;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:30}
+a{color:var(--acc);text-decoration:none}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:6px;height:56px;overflow-x:auto}
+nav .logo{font-weight:700;margin-right:auto;white-space:nowrap}
+nav a.l{color:var(--muted);padding:6px 10px;border-radius:8px;font-size:14px;white-space:nowrap}
+nav a.l.on{color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent)}
+button{font:inherit;cursor:pointer}
+#theme{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:8px;padding:5px 10px}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));z-index:40}
+.hero{padding:72px 0 56px;text-align:center}
+.av{width:120px;height:120px;border-radius:50%;margin:0 auto 18px;display:block;object-fit:cover;border:3px solid var(--card);box-shadow:0 0 0 3px var(--acc),0 8px 24px rgba(0,0,0,.18)}
+h1{font-size:clamp(28px,6vw,44px);margin:0 0 6px}
+.role{font-size:clamp(16px,3.5vw,20px);color:var(--muted);min-height:1.7em}
+.cur{display:inline-block;width:2px;height:1em;background:var(--acc);margin-left:2px;vertical-align:-2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.btn{padding:10px 18px;border-radius:10px;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--text)}
+.btn.p{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:0}
+section{padding:44px 0}
+h2{font-size:24px;margin:0 0 20px}
+h2::after{content:"";display:block;width:44px;height:3px;border-radius:3px;margin-top:6px;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.stats{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:16px}
+.stat{text-align:center}.stat b{display:block;font-size:30px;color:var(--acc)}.stat span{font-size:13px;color:var(--muted)}
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:20px}
+.tl .it{position:relative;margin-bottom:16px}
+.tl .it::before{content:"";position:absolute;left:-27px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--acc);border:2px solid var(--bg)}
+.tl small{color:var(--muted)}
+.sk{margin-bottom:14px}.sk .top{display:flex;justify-content:space-between;font-size:14px;margin-bottom:5px}
+.sk .top em{font-style:normal;color:var(--muted)}
+.track{height:8px;border-radius:8px;background:var(--line);overflow:hidden}
+.fill{height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:color-mix(in srgb,var(--acc) 12%,transparent);color:var(--acc);margin:8px 6px 0 0}
+.card h3{margin:0 0 4px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14.5px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.fill{transition:none}.cur{animation:none}}
+form{display:grid;gap:10px}
+input,textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);width:100%}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0}
+#top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:42px;height:42px;border-radius:50%;border:0;background:var(--acc);color:#fff;font-size:18px;opacity:0;pointer-events:none;transition:opacity .3s}
+#top.show{opacity:1;pointer-events:auto}
+</style>
 </head>
 <body>
-  <!-- NAVIGATION -->
-  <nav>
-    <div class="container nav-wrap">
-      <div class="brand">
-        <div class="logo">AR</div>
-        <div>Abdurrasyid<span style="color:var(--gold)"> Riskullah</span></div>
-      </div>
-      <div class="menu">
-        <a href="#about">Tentang</a>
-        <a href="#education">Pendidikan</a>
-        <a href="#experience">Pengalaman</a>
-        <a href="#skills">Skill</a>
-        <a href="#projects">Proyek</a>
-      </div>
-    </div>
-  </nav>
+<div id="bar"></div>
+<header><div class="wrap"><nav>
+<span class="logo">AR.</span>
+<a class="l" href="#tentang">Tentang</a><a class="l" href="#skill">Skill</a><a class="l" href="#pengalaman">Pengalaman</a><a class="l" href="#proyek">Proyek</a><a class="l" href="#kontak">Kontak</a>
+<button id="theme" aria-label="Ganti tema">🌓</button>
+</nav></div></header>
 
-  <!-- HERO SECTION -->
-  <header class="container hero">
-    <h1>Siap Belajar, Berkontribusi, dan Berkembang.</h1>
-    <p class="subtitle"> berstatus (cuti) Mahasiswa S1 Teknik Informatika di Universitas Esa Unggul. Tertarik pada pengembangan web (Frontend & Backend) dan UI/UX.</p>
-    <div class="badges">
-      <span class="badge">Bekasi, Indonesia</span>
-      <span class="badge">Open to Work</span>
-      <span class="badge">Informatics Student</span>
-    </div>
-    <div class="actions">
-      <a class="btn primary" href="#about">Hubungi Saya</a>
-      <a class="btn" href="mailto:abdurrasyidr59@gmail.com">Email</a>
-      <a class="btn" href="tel:+6285742607448">Telepon</a>
-      <a class="btn" href="https://1drv.ms/b/c/51a2bfbc7e1ba292/EeDJwP_xhXdJgJRIsRIcBHwBR-WM2JCGwkQxSJWU5aOFxw?e=5jZSND" target="_blank">Lihat CV</a>
-    </div>
-  </header>
+<main class="wrap">
+<div class="hero">
+<img class="av" alt="Foto Abdurrasyid Riskullah" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCADwAPADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDkqKKK+KP6dCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKZJLFH/rJET/eYCqUW9jOdSEFeTH0VnXOs2UIDGZGTuwPAptnqU95G09tZs0A+6zNtZvoKv2E7XscizLDOfIppvyNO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">
+<h1>Abdurrasyid Riskullah</h1>
+<div class="role"><span id="typed"></span><span class="cur"></span></div>
+<div class="cta"><a class="btn p" href="#kontak">Hubungi Saya</a><a class="btn" href="#proyek">Lihat Proyek</a></div>
+</div>
 
-  <main class="container">
-    <!-- ABOUT -->
-    <section id="about">
-      <div class="sec-head">
-        <h2>Tentang Saya</h2>
-      </div>
-      <div class="about" >
-        <div class="panel card gold">
-          <p>Halo! Saya <strong>Abdurrasyid Riskullah</strong>, lulusan SMAN 7 Tambun Selatan dan saat ini menempuh pendidikan <strong>S1 Teknik Informatika</strong> di Universitas Esa Unggul. Saya memiliki ketertarikan pada bidang sosial serta teknologi, terutama pengembangan <strong>website</strong> dan perancangan <strong>UI/UX</strong>. Saya terbiasa bekerja rapi, senang belajar hal baru, dan siap berkontribusi dalam tim.</p>
-          <ul class="list">
-            <li><strong>Domisili:</strong> Bekasi, Indonesia</li>
-            <li><strong>Email:</strong> <a href="mailto:abdurrasyidr59@gmail.com">abdurrasyidr59@gmail.com</a></li>
-            <li><strong>Telepon:</strong> <a href="tel:+6285742607448">0857-4260-7448</a></li>
-            <li><strong>CV:</strong> <a href="https://1drv.ms/b/c/51a2bfbc7e1ba292/EeDJwP_xhXdJgJRIsRIcBHwBR-WM2JCGwkQxSJWU5aOFxw?e=5jZSND">lihat CV </a></li>
+<section id="tentang" class="rv">
+<h2>Tentang Saya</h2>
+<div class="card">
+<p style="color:var(--text);font-size:16px">Mahasiswa Teknik Informatika Universitas Esa Unggul dari Bekasi. Saya tertarik pada bidang sosial dan teknologi, terbiasa bekerja dengan target, dan tetap terbuka untuk mempelajari bidang lainnya. Saat ini saya mencari kesempatan magang untuk belajar langsung dan berkontribusi.</p>
+<div class="stats">
+<div class="stat"><b data-n="500" data-s="+">0</b><span>paket disortir per sesi</span></div>
+<div class="stat"><b data-n="4" data-s=" tahun">0</b><span>pengalaman kerja lapangan</span></div>
+<div class="stat"><b data-n="5">0</b><span>skill utama</span></div>
+</div>
+</div>
+</section>
 
-            <li><strong>Status:</strong> lulusan SMA N 7 Tambun Selatan dan masih berstatus Mahasiswa Aktif</li>
-          </ul>
-        </div>
-        <div class="panel card">
-          <h3 style="margin-top:0">Sorotan Nilai</h3>
-          <ul class="list">
-            <li><strong>Adaptif:</strong> berpengalaman di lingkungan operasional (sorting paket) dan usaha keluarga.</li>
-            <li><strong>Teliti & Tertib:</strong> terbiasa memilah, mengelompokkan, dan memastikan akurasi.</li>
-            <li><strong>Komunikatif:</strong> pengalaman melayani pelanggan dan kegiatan organisasi (Karang Taruna).</li>
-            <li><strong>Growth Mindset:</strong> aktif belajar HTML, CSS, MySQL, dan Figma.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+<section id="skill" class="rv">
+<h2>Skill</h2>
+<div class="card" id="skills"></div>
+</section>
 
-    <!-- EDUCATION -->
-    <section id="education">
-      <div class="sec-head">
-        <h2>Pendidikan</h2>
-      </div>
-      <div class="card">
-        <div class="timeline">
-          <div class="t-item">
-            <div class="t-title">Universitas Esa Unggul — S1 Teknik Informatika</div>
-            <div class="t-meta">2023 – sekarang</div>
-          </div>
-          <div class="t-item">
-            <div class="t-title">SMAN 7 Tambun Selatan</div>
-            <div class="t-meta">2020 – 2023 • IPS</div>
-          </div>
-        </div>
-      </div>
-    </section>
+<section id="pengalaman" class="rv">
+<h2>Pengalaman</h2>
+<div class="tl">
+<div class="card it"><h3>Sortir Paket (Daily Worker)</h3><small>J&amp;T / Shopee / Anteraja · 2022 – sekarang</small><p>Menyortir lebih dari 500 paket berdasarkan tujuan pengiriman dengan akurat dan sesuai target.</p></div>
+<div class="card it"><h3>Membantu Usaha Orang Tua</h3><small>2023 – sekarang</small><p>Menyiapkan barang dagangan dan melayani pelanggan.</p></div>
+<div class="card it"><h3>Anggota / Pengurus Karang Taruna</h3><small>Organisasi</small><p>Aktif dalam kegiatan kepemudaan di lingkungan sekitar.</p></div>
+<div class="card it"><h3>Pendidikan</h3><small>SMAN 7 Tambun Selatan (IPS) 2020 – 2023 · Universitas Esa Unggul 2020 – sekarang</small><p>Pencapaian: menyelesaikan target yang sudah ditentukan.</p></div>
+</div>
+</section>
 
-    <!-- EXPERIENCE -->
-    <section id="experience">
-      <div class="sec-head">
-        <h2>Pengalaman</h2>
-      </div>
-      <div class="grid cols-2">
-        <div class="card project">
-          <div class="thumb">Sorting — J&T / Shopee</div>
-          <div class="t-meta">2022</div>
-          <ul class="list">
-            <li>Menyortir paket berdasarkan tujuan pengiriman.</li>
-            <li>Memastikan label, tujuan, dan kategori sesuai.</li>
-            <li>Berkontribusi pada alur operasional yang efisien.</li>
-          </ul>
-        </div>
-        <div class="card project">
-          <div class="thumb">Membantu Usaha Orang Tua</div>
-          <div class="t-meta">2023 – sekarang</div>
-          <ul class="list">
-            <li>Menyiapkan barang, melayani pelanggan.</li>
-            <li>Belajar komunikasi langsung dan manajemen waktu.</li>
-          </ul>
-        </div>
-        <div class="card project">
-          <div class="thumb">Karang Taruna</div>
-          <div class="t-meta">Anggota / Pengurus</div>
-          <ul class="list">
-            <li>Terlibat dalam kegiatan sosial dan kepemudaan lingkungan.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+<section id="proyek" class="rv">
+<h2>Proyek Kuliah</h2>
+<div class="grid">
+<div class="card"><h3>Klasifikasi SMS Spam</h3><p>Naive Bayes dengan TF-IDF mengikuti metodologi CRISP-DM (proyek kelompok).</p><span class="tag">Machine Learning</span><span class="tag">Python</span></div>
+<div class="card"><h3>UML Laundry Kiloan</h3><p>Activity, Sequence, dan Collaboration Diagram untuk sistem laundry kiloan.</p><span class="tag">UML</span><span class="tag">Analisis Sistem</span></div>
+<div class="card"><h3>Desain Jaringan Komputer</h3><p>Proposal desain jaringan dan studi kasus jaringan SCADA kilang minyak.</p><span class="tag">Jaringan</span></div>
+</div>
+</section>
 
-    <!-- SKILLS -->
-    <section id="skills">
-      <div class="sec-head">
-        <h2>Skill</h2>
-      </div>
-      <div class="card">
-        <div class="skill-badges">
-          <span class="s-badge">Microsoft Word — Intermediate</span>
-          <span class="s-badge">Microsoft Excel — Basic</span>
-          <span class="s-badge">HTML — Intermediate</span>
-          <span class="s-badge">CSS — Intermediate</span>
-          <span class="s-badge">MySQL — Intermediate</span>
-          <span class="s-badge">Figma — Basic</span>
-          <span class="s-badge">Komunikatif</span>
+<section id="kontak" class="rv">
+<h2>Kontak</h2>
+<div class="grid">
+<div class="card"><h3>Terhubung</h3><p>📍 Bekasi, Indonesia<br>✉️ <a href="mailto:abdurrasyidr59@gmail.com">abdurrasyidr59@gmail.com</a><br>📱 <a href="https://wa.me/6285742607448" target="_blank" rel="noopener">0857-4260-7448</a></p></div>
+<div class="card"><h3>Kirim Pesan</h3>
+<form id="f"><input id="n" placeholder="Nama" required><textarea id="m" rows="3" placeholder="Pesan" required></textarea><button class="btn p" type="submit">Kirim via Email</button></form></div>
+</div>
+</section>
+</main>
+<footer>© <span id="yr"></span> Abdurrasyid Riskullah</footer>
+<button id="top" aria-label="Ke atas">↑</button>
 
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects">
-      <div class="sec-head">
-        <h2>Proyek</h2>
-      </div>
-      <div class="grid cols-3">
-        <article class="card project">
-          <div class="thumb">Landing Page Sederhana</div>
-          <h3 style="margin:8px 0 6px">Portfolio v1</h3>
-          <p class="note">Landing page responsif dengan HTML & CSS murni.</p>
-          <div class="tags">
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-            <span class="tag">Responsif</span>
-          </div>
-        </article>
-        <article class="card project">
-          <div class="thumb">UI sederhana </div>
-          <h3 style="margin:8px 0 6px">pembuangan sampah app</h3>
-          <p class="note">Wireframe Figma untuk aplikasi pembuangan sampah.</p>
-          <div class="tags">
-            <span class="tag">Figma</span>
-            <span class="tag">UI/UX</span>
-          </div>
-        </article>
-        <article class="card project">
-          <div class="thumb">Mini Database</div>
-          <h3 style="margin:8px 0 6px">Inventori Sederhana</h3>
-          <p class="note">Skema MySQL untuk stok barang usaha.</p>
-          <div class="tags">
-            <span class="tag">MySQL</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-  <!-- FOOTER -->
-  <footer>
-    © <span id="year"></span> Abdurrasyid Riskullah&chatgpt
-  </footer>
-
-  <script src="script.js"></script>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return document.querySelectorAll(s)};
+// Tema (tersimpan bila storage tersedia)
+var root=document.documentElement;
+try{var t=localStorage.getItem('theme');if(t)root.setAttribute('data-theme',t)}catch(e){}
+$('#theme').onclick=function(){
+  var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme:dark)').matches);
+  var n=dark?'light':'dark';root.setAttribute('data-theme',n);
+  try{localStorage.setItem('theme',n)}catch(e){}
+};
+$('#yr').textContent=new Date().getFullYear();
+// Efek mengetik
+var roles=['Mahasiswa Teknik Informatika','Frontend Enthusiast','Mencari Magang'],ri=0,ci=0,del=false,el=$('#typed');
+function tick(){
+  var w=roles[ri];ci+=del?-1:1;el.textContent=w.slice(0,ci);
+  var d=del?40:80;
+  if(!del&&ci===w.length){del=true;d=1400}
+  else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;d=350}
+  setTimeout(tick,d);
+}
+tick();
+// Skill bar
+var skills=[['Microsoft Word','Intermediate',65],['Microsoft Excel','Basic',35],['Frontend (HTML, CSS)','Intermediate',65],['Backend (MySQL)','Intermediate',65],['UI/UX Design (Figma)','Basic',35]];
+$('#skills').innerHTML=skills.map(function(s){return '<div class="sk"><div class="top"><span>'+s[0]+'</span><em>'+s[1]+'</em></div><div class="track"><div class="fill" data-w="'+s[2]+'"></div></div></div>'}).join('');
+// Counter
+function count(e){var n=+e.dataset.n,s=e.dataset.s||'',st=null;
+  function f(ts){st=st||ts;var p=Math.min((ts-st)/1200,1);e.textContent=Math.round(n*p)+(p===1?s:'');if(p<1)requestAnimationFrame(f)}
+  requestAnimationFrame(f)}
+// Reveal saat scroll
+var io=new IntersectionObserver(function(es){es.forEach(function(x){
+  if(!x.isIntersecting)return;var s=x.target;s.classList.add('in');
+  s.querySelectorAll('.fill').forEach(function(b){b.style.width=b.dataset.w+'%'});
+  s.querySelectorAll('[data-n]').forEach(count);io.unobserve(s)})},{threshold:.15});
+$$('.rv').forEach(function(s){io.observe(s)});
+// Nav aktif + progress + tombol atas
+var secs=[].slice.call($$('section')),links=[].slice.call($$('nav a.l'));
+addEventListener('scroll',function(){
+  var h=document.documentElement,y=scrollY;
+  $('#bar').style.width=(y/(h.scrollHeight-innerHeight)*100)+'%';
+  $('#top').classList.toggle('show',y>500);
+  var cur=secs.filter(function(s){return s.getBoundingClientRect().top<140}).pop();
+  links.forEach(function(a){a.classList.toggle('on',!!cur&&a.getAttribute('href')==='#'+cur.id)});
+},{passive:true});
+$('#top').onclick=function(){scrollTo({top:0,behavior:'smooth'})};
+// Form: buka aplikasi email
+$('#f').onsubmit=function(e){e.preventDefault();
+  location.href='mailto:abdurrasyidr59@gmail.com?subject='+encodeURIComponent('Pesan dari '+$('#n').value)+'&body='+encodeURIComponent($('#m').value)};
+})();
+</script>
 </body>
 </html>
